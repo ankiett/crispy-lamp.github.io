@@ -1,9 +1,10 @@
 ---
 layout: home
+title: Ankitkumar B. Maddewad
 ---
-# Ankitkumar B. Maddewad
 **Energy Systems & Battery Optimization Engineer**
-I work at the intersection of control systems, optimization, and energy markets—
+
+I work at the intersection of forecasting, optimization, and energy markets—
 designing dispatch and revenue optimization engines for grid-scale battery
 storage and hybrid renewable plants.
 
@@ -18,4 +19,5 @@ studies and technical writing that reflect how I model problems, make tradeoffs,
 and design optimization-driven systems.
 
 → Visit **Work** for case-style projects
+
 → Visit **Writing** for technical notes and essays

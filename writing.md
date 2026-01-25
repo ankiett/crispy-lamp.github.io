@@ -8,4 +8,5 @@ A practical look at how constraints and markets destroy textbook strategies.
 Where theory meets operational reality.
 - **From Control Theory to Market-Aware Dispatch**
 Translating continuous-time thinking into discrete market actions.
+
 *(Articles coming soon.)*

@@ -2,18 +2,34 @@
 layout: page
 title: About
 ---
-I am an engineer specializing in energy systems, optimization, and control.
-My background is in Electrical Engineering with a focus on Control Systems, and
-my professional work centers on building market-facing optimization engines for
-battery storage and hybrid renewable assets.
-In practice, this means:
-- Translating market rules into executable optimization models
-- Designing dispatch logic under physical, contractual, and regulatory
-constraints
-- Bridging long-horizon revenue planning with real-time operational control
-- Making systems robust to uncertainty in prices, forecasts, and asset behavior
-I am particularly interested in how theoretical constructs—MPC, MILP, control
-theory—behave when exposed to the messy reality of grids, markets, and
-operations.
-This site is designed as an industry-oriented technical profile: less about code
-volume, more about how real systems are framed and built.
+I develop revenue optimization models for grid-scale battery storage and 
+hybrid energy systems—where engineering decisions directly translate into 
+market outcomes. These techno-economic models helps user assess the commercial viability 
+of energy projects.
+
+My work sits at the intersection of:
+- physical asset behavior,
+- market rules and pricing mechanisms, and
+- long-horizon economic objectives.
+
+In practice, this means building engines that decide *when to charge, 
+discharge, commit, or hold back*—under real-world constraints such as power 
+limits, efficiency, degradation, market coupling, and operational uncertainty.
+
+Predominantly used models include:
+- Grid scale BESS
+- Solar Only
+- Solar + BESS, (Hybrid & Co-located configuration)
+- Wind + BESS
+
+Special models:
+- Solar + Thermal ESS
+- Hydrogen production plant + Solar
+- EV charging station
+- Hydro Power + BESS + Solar
+- Combined-Cycle Gas Turbine(CCGT) plant
+
+Most of my professional models are proprietary. This site presents IP-safe 
+case studies and technical writing that reflect how I frame energy problems, 
+model constraints, and design production-grade optimization systems.
+
