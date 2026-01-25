@@ -4,19 +4,19 @@ title: Ankitkumar B. Maddewad
 ---
 **Energy Systems & Battery Optimization Engineer**
 
-I work at the intersection of forecasting, optimization, and energy markets—
-designing dispatch and revenue optimization engines for grid-scale battery
-storage and hybrid renewable plants.
+I develop revenue & dispatch optimization models, financial models, asset-sizing models,
+price-forecasting models that help investors and operators assess the commercial 
+viability and operational behavior of energy projects.
 
-My work focuses on:
-- Battery energy storage systems (BESS)
-- Hybrid renewable + storage plants
-- Market-based optimization
-- Dispatch & operational control under real-world constraints
+These energy projects mainly includes BESS, solar, wind and their hybrid configuration—along 
+with some special systems like gas turbine plant, hydrogen production facility, hydropower + BESS, 
+solar + thermal ESS, and EV charging station.
 
-Most of my professional systems are proprietary. This site presents IP-safe case
-studies and technical writing that reflect how I model problems, make tradeoffs,
-and design optimization-driven systems.
+My work bridges real-world constraints, market rules, and long-term revenue 
+objectives to deliver optimization systems that perform in real markets.
+
+Explore my work and writing below to see how I frame energy problems, model 
+constraints, and design robust solutions.
 
 → Visit **Work** for case-style projects
 
